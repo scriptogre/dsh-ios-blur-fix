@@ -1,0 +1,3 @@
+- insert:
+    - id: ios-blur-fix
+      name: '@local/dsh-ios-blur-fix'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "iOS top blur fix",
+    "description": "Adds a hidden top surface that stops the iOS 27 Home Screen app's top-edge blur."
+  }
+}
